@@ -1,0 +1,36 @@
+{
+  "name": "spriteproof",
+  "version": "0.1.0",
+  "description": "Checks game sprites and sprite sheets made by AI: wrong frame size, cut-off frames, jitter, halos, leftover chroma key, fake transparency. PNG, no dependencies.",
+  "type": "module",
+  "bin": {
+    "spriteproof": "bin/spriteproof.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "gamedev",
+    "sprite",
+    "spritesheet",
+    "pixel-art",
+    "png",
+    "linter",
+    "ai",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/spriteproof.git"
+  }
+}
